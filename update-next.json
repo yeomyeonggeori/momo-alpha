@@ -1,28 +1,28 @@
 {
-  "version": "0.1.48",
-  "notes": "내 글이 오른쪽에 보여요. 폰은 사람과 날짜로 글을 찾고 인박스에서 바로 결정하고, 웹과 데스크탑은 로그아웃 없이 워크스페이스를 옮겨 가요.",
-  "pub_date": "2026-12-22T05:58:47Z",
+  "version": "0.1.50",
+  "notes": "웹과 데스크탑에서는 ⌘K 한 칸에서 찾고 시켜요. 폰에서는 글을 꾹 누르면 바로 곁에 메뉴가 떠요.",
+  "pub_date": "2026-12-23T15:23:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWtoZkdYcmp2YXRLVy9wN29KTXcwK1JzR1hOOUM5TDVLb1NKVzZWcUdZN1phS2QzejJFaXFXM0NXenkrYzRmTlNqcEcyYmdXUU03R0hSMnRyQUN1Q2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE4MzM1CWZpbGU6b29ydC0wLjEuNDgtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpZQWh5UTc5bjZRb3FzZ2hxOVVES2EwT01yUGI0NFlSY3BHamVvcTZha3ZnVnBKVzRXRFpSQmxkNm1PZ0hJUGIzTWRYVk1XVDBUYzJJTTdYNHQrZXJDZz09Cg==",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.48/oort-0.1.48-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW84a1ZWcGFnWlY0V2lpY0szdkx4Zjlrd004aGM0bVJBVEs1cEtpd3dCaUVkWnV4S20raFJUbG50QytGSUx3d2FjODd2UUp3SWxZZEhhU25rU3NEVXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5NDMwCWZpbGU6b29ydC0wLjEuNTAtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpuQm1xTGpva3ZKVzIvNE9odmVISHc3S09SalZqQjdpZWYzRGhoTE01dGtBSzhXYkcvb3lCZnp5bENJSE1uQ3dESmw0M2hoMXdpT3ZkaE5OTExicENCUT09Cg==",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.50/oort-0.1.50-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWs0RlhFY2RLNS9rdVh3TXdWdGlFeFNOSG5DSnEvMWhrMTNIRFVlUC80cTBrTG51K0tPSGJBYkwxMXZ2Qm1oam5hQXNQQTBRZHJiR1B6SlJmNmUvNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5MDk5CWZpbGU6b29ydC0wLjEuNDgtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cm9XdEN2RmZFUlRsazZZWFl2bWUycld5eXQ3bEpLTHJzUlZLZmxYQUJvQ0RySXpZRWdzSytSbnhmb2JoWVZBZXd5SHFIQVdVNHhmR1RrdlduTDhUWEJBPT0K",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.48/oort-0.1.48-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW9LT25JU25yYTFWSUJTbU5LalVnOG92UnZLYTl0eldoY3RDZnNnMmVsWE9EME5jQUE1K1NvTGl2aE15TEtUMkRzaVFHS2RVMllMN2I3VnF6S2pYOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5MzQwCWZpbGU6b29ydC0wLjEuNTAtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CkE5U2RwaGVxY0luamNIRERTS2xyY2V4eU5GSnJ0MHN5VSs1TjA3UXg0NGxlMTZpcnQ2YTJGNXdqTnprN2VZWS8wM3Y4TUsyczRsQVRUQTRFamh4ZENRPT0K",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.50/oort-0.1.50-darwin-x86_64.app.tar.gz"
     }
   },
   "oort_notes": {
     "v": 1,
     "ko": [
-      "내 글은 오른쪽에 보여요",
-      "로그아웃 없이 워크스페이스를 옮겨 가요",
-      "색과 단추를 내 취향대로 바꿔요"
+      "찾기와 시키기를 한 칸에서 해요",
+      "없는 이모티콘은 말로 부탁해요",
+      "다 쓴 채널은 보관하고 되살려요"
     ],
     "en": [
-      "Your messages sit on the right",
-      "Switch workspaces without signing out",
-      "Make the colors and buttons your own"
+      "Find or ask in one box",
+      "Ask for the emoticon you are missing",
+      "Archive channels you are done with"
     ]
   }
 }
