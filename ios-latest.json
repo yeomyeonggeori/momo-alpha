@@ -1,7 +1,7 @@
 {
   "ios": {
-    "latest_build": 3114,
-    "version": "0.1.50",
+    "latest_build": 3115,
+    "version": "0.1.51",
     "testflight": true
   }
 }
