@@ -1,28 +1,26 @@
 {
-  "version": "0.1.50",
-  "notes": "웹과 데스크탑에서는 ⌘K 한 칸에서 찾고 시켜요. 폰에서는 글을 꾹 누르면 바로 곁에 메뉴가 떠요.",
-  "pub_date": "2026-12-23T15:23:55Z",
+  "version": "0.1.51",
+  "notes": "폰에서도 코메토에게 바로 시키고, 대화 화면이 넓어졌어요. 웹과 데스크탑은 나를 부른 글의 알림을 더 챙겨요.",
+  "pub_date": "2026-12-24T03:00:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW84a1ZWcGFnWlY0V2lpY0szdkx4Zjlrd004aGM0bVJBVEs1cEtpd3dCaUVkWnV4S20raFJUbG50QytGSUx3d2FjODd2UUp3SWxZZEhhU25rU3NEVXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5NDMwCWZpbGU6b29ydC0wLjEuNTAtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpuQm1xTGpva3ZKVzIvNE9odmVISHc3S09SalZqQjdpZWYzRGhoTE01dGtBSzhXYkcvb3lCZnp5bENJSE1uQ3dESmw0M2hoMXdpT3ZkaE5OTExicENCUT09Cg==",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.50/oort-0.1.50-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW9sVUtrUU9PUmpFKzdzczM1WVovWU9BRDlGdmRramRPU00rQ0ZCZmNRNUUvOEU0U3lia2diRjJuU2drR3hHS2dsRFkxZm9wV0hOR1EzRTVPZmE1UWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwNzczCWZpbGU6b29ydC0wLjEuNTEtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpiWnQxMUgrVUxJWXRnT0JOaU1FQWJRK20ra3VuVk45REtRMTFrR3ZQMGpNdEp6OFVQNDZHOEJZNWJ0S0xkYU1QSmV3OVc0RlNMUjk3WXFsWG9SdXZBdz09Cg==",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.51/oort-0.1.51-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW9LT25JU25yYTFWSUJTbU5LalVnOG92UnZLYTl0eldoY3RDZnNnMmVsWE9EME5jQUE1K1NvTGl2aE15TEtUMkRzaVFHS2RVMllMN2I3VnF6S2pYOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5MzQwCWZpbGU6b29ydC0wLjEuNTAtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CkE5U2RwaGVxY0luamNIRERTS2xyY2V4eU5GSnJ0MHN5VSs1TjA3UXg0NGxlMTZpcnQ2YTJGNXdqTnprN2VZWS8wM3Y4TUsyczRsQVRUQTRFamh4ZENRPT0K",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.50/oort-0.1.50-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWkxdC80dGgrYWRoNXZDWWhwQ2h0aGtWZDBicC9Vc3Fjc0tsNzI4T2JaTEJuMU1xZmtJUHhQNXlyZWFHdncvZTFiZWE2UTNKQWVYeCtPMUJ2cldsUmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxMDc5CWZpbGU6b29ydC0wLjEuNTEtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjNaU0VzNWZSbmNveGRqSHJ1Yk91YTVUeUdLTXd4ZTZUSlhOSnhCMUZRemxWYVdnQnZHdHJqa25HZHZRbXFydXlhK2FjRUFTWDdKc0ErUEl1a1pMekFBPT0K",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.51/oort-0.1.51-darwin-x86_64.app.tar.gz"
     }
   },
   "oort_notes": {
     "v": 1,
     "ko": [
-      "찾기와 시키기를 한 칸에서 해요",
-      "없는 이모티콘은 말로 부탁해요",
-      "다 쓴 채널은 보관하고 되살려요"
+      "단추가 또렷해졌어요",
+      "대화가 아주 많아도 나를 부른 글의 알림이 떠요"
     ],
     "en": [
-      "Find or ask in one box",
-      "Ask for the emoticon you are missing",
-      "Archive channels you are done with"
+      "Buttons are easier to tell apart",
+      "Alerts for mentions arrive even with a great many conversations"
     ]
   }
 }
