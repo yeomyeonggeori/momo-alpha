@@ -1,26 +1,28 @@
 {
-  "version": "0.1.51",
-  "notes": "폰에서도 코메토에게 바로 시키고, 대화 화면이 넓어졌어요. 웹과 데스크탑은 나를 부른 글의 알림을 더 챙겨요.",
-  "pub_date": "2026-12-24T03:00:30Z",
+  "version": "0.1.52",
+  "notes": "업무를 프로젝트로 묶어 단계마다 맡기고 확인해요. 폰의 첫 화면은 사람과 채널 두 칸이 되고, 쓰던 에이전트도 글 하나로 데려와요.",
+  "pub_date": "2026-12-25T15:35:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW9sVUtrUU9PUmpFKzdzczM1WVovWU9BRDlGdmRramRPU00rQ0ZCZmNRNUUvOEU0U3lia2diRjJuU2drR3hHS2dsRFkxZm9wV0hOR1EzRTVPZmE1UWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwNzczCWZpbGU6b29ydC0wLjEuNTEtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpiWnQxMUgrVUxJWXRnT0JOaU1FQWJRK20ra3VuVk45REtRMTFrR3ZQMGpNdEp6OFVQNDZHOEJZNWJ0S0xkYU1QSmV3OVc0RlNMUjk3WXFsWG9SdXZBdz09Cg==",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.51/oort-0.1.51-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZXJRZXpMS21LdWpnbFJWQ1g2Y1BBdTM1L0c5Sk11eVFXZHVXcU1tVVRmUHprMzBma1BGYW1ROGl3ejkxRHRya1lHS2hxZ2NJSWdPWTFoSTA0bklOakFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEyNDk4CWZpbGU6b29ydC0wLjEuNTItZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negp0SW45NE9tNWhDRWwvQUZZYmZYd3JnTEtkaDJYRnplUXdsZDZiaXU2VXVYM0htQzM1MVZiSUNkNUR6Sjl2N2JEZ1JUM2kreU9VQy95Tys0Tm9mRlhBdz09Cg==",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.52/oort-0.1.52-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWkxdC80dGgrYWRoNXZDWWhwQ2h0aGtWZDBicC9Vc3Fjc0tsNzI4T2JaTEJuMU1xZmtJUHhQNXlyZWFHdncvZTFiZWE2UTNKQWVYeCtPMUJ2cldsUmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxMDc5CWZpbGU6b29ydC0wLjEuNTEtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjNaU0VzNWZSbmNveGRqSHJ1Yk91YTVUeUdLTXd4ZTZUSlhOSnhCMUZRemxWYVdnQnZHdHJqa25HZHZRbXFydXlhK2FjRUFTWDdKc0ErUEl1a1pMekFBPT0K",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.51/oort-0.1.51-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZW8xRTFSVkpnd09UTzZYdTdOUDBmRHpYbW5kUDcyUmN4OWFyZWpQenljQzlMSHVHdHNvbjIwNmd5dHFLOC9saWpaUVNZa0d4L1hmbXF1YitUejVCcUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEyOTE0CWZpbGU6b29ydC0wLjEuNTItZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6ClBFamkvQUdEZWt0ekhha2pGUFZieTRqZjdndW1UVkVnc2duUHRDVTV5U014QTI2OFh4RElWSStuQVI1VzdIVmpFQTgyMEFXK1dYdmNCcjNTTmV5T0RRPT0K",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.52/oort-0.1.52-darwin-x86_64.app.tar.gz"
     }
   },
   "oort_notes": {
     "v": 1,
     "ko": [
-      "단추가 또렷해졌어요",
-      "대화가 아주 많아도 나를 부른 글의 알림이 떠요"
+      "업무를 맡기고, 확인하고, 넘겨요",
+      "나에게 온 업무가 인박스 맨 위에 서요",
+      "쓰던 에이전트를 글 하나로 데려와요"
     ],
     "en": [
-      "Buttons are easier to tell apart",
-      "Alerts for mentions arrive even with a great many conversations"
+      "Hand work over, check it and pass it on",
+      "Work that comes to you sits at the top of the Inbox",
+      "Bring in an agent you already use with one message"
     ]
   }
 }
