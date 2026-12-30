@@ -1,28 +1,28 @@
 {
-  "version": "0.1.53",
-  "notes": "맥에서는 터미널을 대화 옆에 두고, 폰에서는 고른 에이전트가 홈 위에 앉아 답해요. 초대에는 QR이 서고, 기다릴 때는 앞에 몇 건인지 보여요.",
-  "pub_date": "2026-12-27T13:37:52Z",
+  "version": "0.1.55",
+  "notes": "폰에서 여러 워크스페이스를 오가고, 목록이 한눈에 들어와요. 함께 있는 대화에서는 코메토가 바로 답하고, 쓰던 비서도 데려와요.",
+  "pub_date": "2026-12-30T10:36:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWw5bVFiUjZSMzhFN1l2VzV4bURxOS96S1BxcG5STk12NnFmVy9kNjlSaWk5TWNKMVkrZEc2YVNVNk9uNG9aWjlBZVNWOGZBaUxBV0pHcmNLc2JDSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2NjIxCWZpbGU6b29ydC0wLjEuNTMtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negorc0ZxSXZRVmpIK3lkNUNUK25sTE0xNXpGcnNZbFJDM1UwL0JyWFlBUTBKVzJIdWtxd3IzcGFzajdYdEJEQmFNQmREVE1zZG1jZ1U0WlIweGRHQlVEZz09Cg==",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.53/oort-0.1.53-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWdNZVpUbjBYVEc2SkwzVzZGS01ROGdrYWF6MmJVUnk0b0VObWgvYXd0NVBLMkZzcGc1WWxIZklxNnlDTEhWcHZwZVR0K3hXZ2tGMW1qQzNtUjRTcGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI2NTUxCWZpbGU6b29ydC0wLjEuNTUtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpVZGo3T0lGZEFId29HZ3NLOE5ZWlA5aWh5TVhQT2RQd3JTeFdTRTZRa1VlakhieHRHajI2MGpiYWhlTCtsbW5YUTducU1NRHZCWlk1REY2bmlTS1lBdz09Cg==",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.55/oort-0.1.55-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWs3eFlCcXdmbFBheXRyTkN1bkdlMVhXbkJsZkhsb3h5bUxSMU8xclhub3RtZHc0UHdJcHI2VVE1TEorZlNaM1doTWlUSFgyQ0lmcHU5RGI2WEtweGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2OTY3CWZpbGU6b29ydC0wLjEuNTMtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmNOUmlmditKK3gzL2JGeU5zK0NMaVZmZDZCcnllMndqa2NVaXJZMG9sa2dxRUw2ZHpmZVh6ay84azFOVWFDaDdMaGxMTEZUZFdqK1dZVTBBMlp2YUN3PT0K",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.53/oort-0.1.53-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWdrYjJHcS9TbitOcWJkZGkrSUFFY0dYM3J2TzZWdlIwT2N5cHpxSW41MUovcngrc2c2VEI3SEsrWmxYMjdUY2s5endpMGRtRjgzdHNaTlJ1UWVoc1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI2OTYyCWZpbGU6b29ydC0wLjEuNTUtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cmd5YnhwZFJyOFhhUnZqRGFLQUsxbHVVZEsxMkM1YzhVTVdDcUdCYjlPOWlrRmFqZitVNFJIMXVzT3ZpMm0reHdPc0cyOFdpRGZEMGdNVjR2blRxS0N3PT0K",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.55/oort-0.1.55-darwin-x86_64.app.tar.gz"
     }
   },
   "oort_notes": {
     "v": 1,
     "ko": [
-      "터미널이 대화 옆에 나란히 서요",
-      "초대에 QR이 함께 서요",
-      "불편한 글을 신고할 수 있어요"
+      "함께 있는 대화에서 코메토가 이어서 답해요",
+      "대화 위에 함께 있는 에이전트가 보여요",
+      "쓰던 비서를 대화로 바로 데려와요"
     ],
     "en": [
-      "The terminal now sits beside your conversation",
-      "Invites now come with a QR code",
-      "You can report a message that bothers you"
+      "cometto follows up in shared direct messages",
+      "See which agents are in a chat at the top",
+      "Bring your own assistant straight into chat"
     ]
   }
 }
