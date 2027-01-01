@@ -1,33 +1,33 @@
 {
-  "version": "0.1.56",
-  "notes": "비서가 지금 무엇을 하는지 보이고, 여럿이 한 대화에 모여요. 에이전트의 물음에는 그 자리에서 답하고, 끝난 업무는 채널에서 결과로 봐요.",
-  "pub_date": "2027-01-01T07:12:53Z",
+  "version": "0.1.57",
+  "notes": "사람을 차단해 글과 알림을 가리고, 대화마다 알림을 얼마나 끌지 골라요.",
+  "pub_date": "2027-01-01T16:09:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZXJSbFdkR3Nhdmd2TE5FVHRHVHVYL0w2TG54VTJPL2ZBb2p4Vll0MXBUZ3ZzVkNMNk5kQytnY0tvTDRpR080b210Q09BdW1NUExaVmU2YU8vYW1pZGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg3MDQzCWZpbGU6b29ydC0wLjEuNTYtZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpZWVlRemJKWkRIdTJ3Y0UwclAyWko5cmE0TGtOcWo5ZWJ2NURLK1lKbWJNWmdTMG5VeDRVeWJibXNmR2NScW9uY2x0RVFiQ3gzUUdrUXJEVmJpTndDQT09Cg==",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.56/oort-0.1.56-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZXBYK28zWmZmM3JHYWFEY2UrQlNtVTY2TzhSYldGTDhmdDdBdWxXRk5IQmRsVEtCenFVQjI1UXhSUnpOUzBLREFScHI2SElrSkcvMFFid2cxYkg0ZHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5MzczCWZpbGU6b29ydC0wLjEuNTctZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negp3aVpZVG1wWit2T0c3dWlZNVZoVWp3TUE3ZlJOaXFmYlc0T2dvU1BteEF6dFRFTWg4SWViTENUNUVpRkpvYVpiNFAxT05lb2c3blJUdS9rOFpVa01BQT09Cg==",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.57/oort-0.1.57-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZWdRM3ptUk1oeUlBZGFPN1NwWkR3MmtjREY0TE1GY2RKUkY5b011UC9TbVZXQW1lR3NSdGFjVWRqalkxbDNwNHFxbVVTYktIa3hGSHRRK092VDdDeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg3NTYwCWZpbGU6b29ydC0wLjEuNTYtZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CitTaGZFbHp0TEpZdnhZdERXWjRINUFrWGJiN3M2SU9ubFNHNHF6WmdrMk5lMC9rZHZmRE4zeEE5d1J3MktuTU9uN1J0VGlGdllQODFKL2EvdjVwOUJRPT0K",
-      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.56/oort-0.1.56-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTlpTbEgxMHR2ZXBKdWxDelppVzJoN25aNTl1dkpGUTZKUmJ6RmhZWlR4eWw3ZzZNU1JXMi9icjBiNDJYc29uTmpTd1ZIdkdnL2ZZUmhqZW1UVm9VQ0o0QVJXb2tCSkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5NzY1CWZpbGU6b29ydC0wLjEuNTctZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnQ1ak9UMEV0dnRpUVE1WkZZVG8wWE1GSVR1citwK0FQcVRkVE1TeVZXTGNSZmtJRXBPenJVMjNwaFpPQnJVQklTUmtmYXVxRTkyVisvRFdXbVBWQkJRPT0K",
+      "url": "https://github.com/yeomyeonggeori/momo-alpha/releases/download/mac-v0.1.57/oort-0.1.57-darwin-x86_64.app.tar.gz"
     }
   },
   "oort_notes": {
     "v": 1,
     "ko": [
-      "비서가 지금 무엇을 하는지 보여요",
-      "여럿이 함께 대화해요",
-      "에이전트의 물음에 그 자리에서 답해요"
+      "차단한 사람의 글과 알림을 가려요",
+      "알림을 얼마나 끌지 골라요",
+      "채널 소식을 미리 봐요"
     ],
     "en": [
-      "See what your assistant is doing right now",
-      "Talk with several people at once",
-      "Answer an agent’s question right where it asks"
+      "Hide messages and alerts from people you block",
+      "Choose how long to mute a conversation",
+      "See what’s happening in a channel"
     ],
     "icons": [
-      "bot",
-      "users",
-      "list-checks"
+      "shield-check",
+      "bell",
+      "hash"
     ]
   }
 }
